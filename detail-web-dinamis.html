@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detail Web Dinamis & Form | Portofolio Muhammad Razak K.Q.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="ASSETS/CSS/style.css" />
+  </head>
+  <body class="theme-pink">
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="index.html" class="logo">PORTO<span>FOLIO.</span></a>
+        <nav id="navMenu">
+          <a href="index.html">Dashboard</a>
+          <a href="biodata.html">Biodata</a>
+          <a href="keahlian-kontak.html">Keahlian & Kontak</a>
+          <a href="pendidikan.html">Pendidikan</a>
+          <a href="proyek.html" class="active">Proyek</a>
+          <a href="tentang-website.html">Tentang Website</a>
+        </nav>
+        <a href="keahlian-kontak.html#kontak" class="nav-button"
+          >Ngobrol Yuk <i class="fas fa-arrow-right"></i
+        ></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <section class="page-banner">
+      <div class="container">
+        <span class="welcome">DETAIL PROYEK</span>
+        <h1>Latihan Web Dinamis <span>&amp; Form</span></h1>
+        <p>Membangun form responsif dengan HTML/CSS dan memproses datanya menggunakan PHP.</p>
+        <div class="breadcrumb"><a href="index.html">Dashboard</a> &nbsp;/&nbsp; <a href="proyek.html">Proyek</a> &nbsp;/&nbsp; Web Dinamis &amp; Form</div>
+      </div>
+    </section>
+
+    <section class="section research">
+      <div class="container">
+
+        <div class="detail-intro card-box">
+          <h2><i class="fab fa-php"></i> Ringkasan Proyek</h2>
+          <p>
+            Latihan membuat halaman web yang bisa menerima data dari pengguna.
+            Tampilan dibangun dengan HTML dan CSS agar responsif, kemudian
+            data dari form dikirim ke PHP untuk divalidasi, dibersihkan, dan
+            ditampilkan kembali. Contoh di bawah adalah gambaran latihan yang
+            saya kerjakan selama kuliah.
+          </p>
+          <div class="tech-list">
+            <span><i class="fab fa-html5"></i>HTML</span>
+            <span><i class="fab fa-css3-alt"></i>CSS</span>
+            <span><i class="fab fa-php"></i>PHP</span>
+            <span><i class="fas fa-paper-plane"></i>Method POST</span>
+            <span><i class="fas fa-server"></i>Server Lokal</span>
+          </div>
+        </div>
+
+        <div class="card-box">
+          <h2><i class="fas fa-table-list"></i> Detail Singkat</h2>
+          <table class="bio-table"><tr><th>Nama latihan</th><td>Latihan Web Dinamis &amp; Form</td></tr><tr><th>Teknologi</th><td>HTML, CSS, PHP</td></tr><tr><th>Pengiriman data</th><td>Method POST dari form ke file PHP</td></tr><tr><th>Tampilan</th><td>Responsif (desktop &amp; HP)</td></tr><tr><th>Fokus belajar</th><td>Form, validasi, pengolahan data, keamanan dasar</td></tr><tr><th>Status</th><td>Latihan kuliah, terus dikembangkan</td></tr></table>
+        </div>
+
+        <div class="section-heading left">
+          <span>YANG DILATIH</span>
+          <h2>Konsep <strong>Web Dinamis</strong></h2>
+        </div>
+        <div class="skills-grid detail-grid">
+          <article class="skill-card">
+            <i class="fab fa-html5"></i>
+            <h3>Form HTML</h3>
+            <p>Input teks, email, select, radio, checkbox, dan textarea beserta atribut name dan required.</p>
+          </article>
+          <article class="skill-card">
+            <i class="fab fa-css3-alt"></i>
+            <h3>Styling &amp; Responsif</h3>
+            <p>Grid dan flexbox serta media query agar form nyaman dipakai di HP maupun laptop.</p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-paper-plane"></i>
+            <h3>Kirim Data</h3>
+            <p>Perbedaan method GET dan POST, serta alur data dari browser ke server.</p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-shield-halved"></i>
+            <h3>Validasi &amp; Keamanan</h3>
+            <p>Memeriksa input kosong, format email, dan membersihkan data dengan htmlspecialchars.</p>
+          </article>
+          <article class="skill-card">
+            <i class="fab fa-php"></i>
+            <h3>Pengolahan PHP</h3>
+            <p>Membaca $_POST, memakai kondisi, lalu menampilkan hasil secara dinamis.</p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-table"></i>
+            <h3>Menampilkan Hasil</h3>
+            <p>Menyajikan data yang dikirim dalam bentuk teks atau tabel.</p>
+          </article>
+        </div>
+
+        <div class="section-heading left">
+          <span>ALUR KERJA</span>
+          <h2>Dari Form ke <strong>Hasil</strong></h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-date">LANGKAH 1</span>
+            <h3>Pengguna mengisi form</h3>
+            <p>Halaman HTML menampilkan form berisi nama, email, program studi, dan pesan.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">LANGKAH 2</span>
+            <h3>Data dikirim (POST)</h3>
+            <p>Saat tombol Kirim ditekan, browser mengirim data ke file proses.php.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">LANGKAH 3</span>
+            <h3>PHP memvalidasi &amp; membersihkan</h3>
+            <p>PHP memeriksa data kosong dan format email, lalu membersihkan karakter berbahaya.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">LANGKAH 4</span>
+            <h3>Hasil ditampilkan</h3>
+            <p>Jika valid, PHP menampilkan ringkasan data; jika tidak, muncul pesan kesalahan.</p>
+          </div>
+        </div>
+
+        <div class="section-heading left">
+          <span>CONTOH KODE</span>
+          <h2>Cuplikan <strong>Latihan</strong></h2>
+        </div>
+        <div class="code-block">
+            <div class="code-head"><span class="dots"><i></i><i></i><i></i></span><strong>form.html &mdash; form input</strong></div>
+            <pre><code><span class="t-c">&lt;!-- form.html --&gt;</span>
+<span class="t-k">&lt;form</span> action=<span class="t-s">"proses.php"</span> method=<span class="t-s">"POST"</span><span class="t-k">&gt;</span>
+  <span class="t-k">&lt;label</span><span class="t-k">&gt;</span>Nama Lengkap<span class="t-k">&lt;/label</span><span class="t-k">&gt;</span>
+  <span class="t-k">&lt;input</span> type=<span class="t-s">"text"</span> name=<span class="t-s">"nama"</span> required<span class="t-k">&gt;</span>
+
+  <span class="t-k">&lt;label</span><span class="t-k">&gt;</span>Email<span class="t-k">&lt;/label</span><span class="t-k">&gt;</span>
+  <span class="t-k">&lt;input</span> type=<span class="t-s">"email"</span> name=<span class="t-s">"email"</span> required<span class="t-k">&gt;</span>
+
+  <span class="t-k">&lt;label</span><span class="t-k">&gt;</span>Program Studi<span class="t-k">&lt;/label</span><span class="t-k">&gt;</span>
+  <span class="t-k">&lt;select</span> name=<span class="t-s">"prodi"</span><span class="t-k">&gt;</span>
+    <span class="t-k">&lt;option</span> value=<span class="t-s">"Informatika"</span><span class="t-k">&gt;</span>Informatika<span class="t-k">&lt;/option</span><span class="t-k">&gt;</span>
+    <span class="t-k">&lt;option</span> value=<span class="t-s">"Sistem Informasi"</span><span class="t-k">&gt;</span>Sistem Informasi<span class="t-k">&lt;/option</span><span class="t-k">&gt;</span>
+  <span class="t-k">&lt;/select</span><span class="t-k">&gt;</span>
+
+  <span class="t-k">&lt;label</span><span class="t-k">&gt;</span>Pesan<span class="t-k">&lt;/label</span><span class="t-k">&gt;</span>
+  <span class="t-k">&lt;textarea</span> name=<span class="t-s">"pesan"</span> rows=<span class="t-s">"4"</span><span class="t-k">&gt;</span><span class="t-k">&lt;/textarea</span><span class="t-k">&gt;</span>
+
+  <span class="t-k">&lt;button</span> type=<span class="t-s">"submit"</span><span class="t-k">&gt;</span>Kirim<span class="t-k">&lt;/button</span><span class="t-k">&gt;</span>
+<span class="t-k">&lt;/form</span><span class="t-k">&gt;</span></code></pre>
+          </div>
+        <div class="code-block">
+            <div class="code-head"><span class="dots"><i></i><i></i><i></i></span><strong>proses.php &mdash; validasi &amp; tampilkan hasil</strong></div>
+            <pre><code><span class="t-k">&lt;?php</span>
+<span class="t-c">// proses.php</span>
+<span class="t-k">if</span> (<span class="t-k">$_SERVER</span>[<span class="t-s">"REQUEST_METHOD"</span>] === <span class="t-s">"POST"</span>) {
+    <span class="t-k">$nama</span>  = htmlspecialchars(trim(<span class="t-k">$_POST</span>[<span class="t-s">"nama"</span>]));
+    <span class="t-k">$email</span> = htmlspecialchars(trim(<span class="t-k">$_POST</span>[<span class="t-s">"email"</span>]));
+    <span class="t-k">$prodi</span> = htmlspecialchars(<span class="t-k">$_POST</span>[<span class="t-s">"prodi"</span>]);
+    <span class="t-k">$pesan</span> = htmlspecialchars(trim(<span class="t-k">$_POST</span>[<span class="t-s">"pesan"</span>]));
+
+    <span class="t-k">if</span> (<span class="t-k">empty</span>(<span class="t-k">$nama</span>) || !filter_var(<span class="t-k">$email</span>, FILTER_VALIDATE_EMAIL)) {
+        <span class="t-k">echo</span> <span class="t-s">"Data belum lengkap atau email tidak valid."</span>;
+    } <span class="t-k">else</span> {
+        <span class="t-k">echo</span> <span class="t-s">"Terima kasih, $nama!"</span>;
+        <span class="t-k">echo</span> <span class="t-s">"Email: $email"</span>;
+        <span class="t-k">echo</span> <span class="t-s">"Prodi: $prodi"</span>;
+    }
+}
+<span class="t-k">?&gt;</span></code></pre>
+          </div>
+        <div class="output-box"><small>CONTOH OUTPUT</small><pre>Terima kasih, Razak!
+Email: razak@email.com
+Prodi: Informatika</pre></div>
+        <div class="code-block">
+            <div class="code-head"><span class="dots"><i></i><i></i><i></i></span><strong>style.css &mdash; tampilan responsif</strong></div>
+            <pre><code>/* Form responsif: dua kolom di layar besar, satu kolom di HP */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}</code></pre>
+          </div>
+
+        <div class="card-box">
+          <h2><i class="fas fa-lightbulb"></i> Yang Saya Pelajari</h2>
+          <ul class="check-list"><li><i class="fas fa-circle-check"></i><span>Memahami bagaimana data berpindah dari browser ke server lewat form.</span></li><li><i class="fas fa-circle-check"></i><span>Tidak pernah memercayai input pengguna: selalu validasi dan bersihkan datanya.</span></li><li><i class="fas fa-circle-check"></i><span>Membedakan halaman statis (HTML) dengan halaman dinamis (diproses PHP).</span></li><li><i class="fas fa-circle-check"></i><span>Menyusun tampilan form yang rapi dan responsif memakai CSS.</span></li><li><i class="fas fa-circle-check"></i><span>Menjalankan PHP di server lokal untuk menguji hasil sebelum dipublikasikan.</span></li></ul>
+        </div>
+
+        <div class="page-nav">
+          <a href="detail-logika-java.html" class="prev"><small><i class="fas fa-arrow-left"></i> Sebelumnya</small><strong>Logika Java</strong></a>
+          <a href="proyek.html" class="next"><small>Selanjutnya <i class="fas fa-arrow-right"></i></small><strong>Proyek</strong></a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <a href="index.html" class="logo">PORTO<span>FOLIO.</span></a>
+        <p>&copy; 2026 Muhammad Razak K.Q. &bull; Catatan Belajar Mahasiswa S1.</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/feed/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/dashboard" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.instagram.com/ruang__berfikirr?gwpx=dGphY3U5d2dwOHZk" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@mhmdqutbi5?_r=1&amp;_t=ZS-9BlghJIpZu4" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="https://youtube.com/@mhmd__637?si=ir8mp69XjuXFpt3s" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="ASSETS/JS/script.js"></script>
+  </body>
+</html>
